@@ -1,0 +1,3 @@
+# El proyecto funciona solo con la biblioteca estandar de Python.
+# matplotlib es opcional y solo se usa para generar la grafica.
+matplotlib>=3.5

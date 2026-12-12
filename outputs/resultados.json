@@ -1,0 +1,45 @@
+{
+  "n_total": 1200,
+  "n_entrenamiento": 901,
+  "n_prueba": 299,
+  "tasa_incumplimiento": 0.2008,
+  "intercepto": -1.6024,
+  "umbral_optimo": 0.26,
+  "coeficientes": {
+    "edad": {
+      "coeficiente": -0.2125,
+      "odds_ratio": 0.8086
+    },
+    "ingreso_mensual": {
+      "coeficiente": -0.5029,
+      "odds_ratio": 0.6048
+    },
+    "antiguedad_laboral_meses": {
+      "coeficiente": -0.2475,
+      "odds_ratio": 0.7808
+    },
+    "razon_deuda_ingreso": {
+      "coeficiente": 0.4909,
+      "odds_ratio": 1.6339
+    },
+    "atrasos_previos": {
+      "coeficiente": 0.6537,
+      "odds_ratio": 1.9227
+    },
+    "monto_solicitado": {
+      "coeficiente": 0.3071,
+      "odds_ratio": 1.3595
+    }
+  },
+  "metricas_prueba": {
+    "exactitud": 0.786,
+    "precision": 0.4737,
+    "recall": 0.6,
+    "f1": 0.5294,
+    "auc": 0.7915,
+    "tp": 36,
+    "fp": 40,
+    "fn": 24,
+    "tn": 199
+  }
+}

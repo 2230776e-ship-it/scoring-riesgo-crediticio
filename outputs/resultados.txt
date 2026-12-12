@@ -1,0 +1,12 @@
+SCORING DE RIESGO CREDITICIO - RESULTADOS
+Clientes: 1200 | Entrenamiento: 901 | Prueba: 299
+Tasa de incumplimiento: 20.08% | Umbral optimo (F1 en entrenamiento): 0.26
+AUC (prueba): 0.7915 | Exactitud: 78.60% | Precision: 47.37% | Recall: 60.00% | F1: 0.5294
+Matriz de confusion: TP=36 FP=40 FN=24 TN=199
+Coeficientes (variables estandarizadas) y odds ratio:
+  edad: -0.2125  (OR=0.8086)
+  ingreso_mensual: -0.5029  (OR=0.6048)
+  antiguedad_laboral_meses: -0.2475  (OR=0.7808)
+  razon_deuda_ingreso: +0.4909  (OR=1.6339)
+  atrasos_previos: +0.6537  (OR=1.9227)
+  monto_solicitado: +0.3071  (OR=1.3595)
